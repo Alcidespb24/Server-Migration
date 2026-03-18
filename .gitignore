@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+*.spec
+
+# Virtual environments
+.venv
+
+# Claude Code
+CLAUDE.md
+
+# Migration output files
+installed_programs.json
+migration_install.log
+migration-bundle.zip
+test_export.json
+test-bundle.zip
+installers/

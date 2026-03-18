@@ -1,0 +1,15 @@
+[project]
+name = "server-migration"
+version = "0.1.0"
+description = "Export and install programs across Windows servers"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+server-migration = "server_migration.cli:main"
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.19.0",
+]
